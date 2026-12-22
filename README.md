@@ -3,7 +3,7 @@
 ### Lead SDET | Vice President – Quality Engineering at BNY
 **Chennai, India** · **10 Years of Experience** · Web, Mobile, API & Event-Driven Automation
 
-I design scalable test automation frameworks, build CI/CD quality gates (PR-level smoke checks & Dockerized parallel runs), and drive performance engineering and observability for mission-critical financial platforms. Lately, I focus on bringing **AI-assisted Quality Engineering**—GitHub Copilot, AI agents, MCP servers, and spec-driven workflows—into daily testing pipelines.
+I design scalable test automation frameworks, build CI/CD quality gates (PR-level smoke checks & Dockerized parallel runs), and drive performance engineering and observability for mission-critical financial platforms. Lately, I focus on bringing **AI-assisted Quality Engineering**, GitHub Copilot, AI agents, MCP servers, and spec-driven workflows, into daily testing pipelines.
 
 ---
 
