@@ -53,18 +53,6 @@ I design scalable test automation frameworks, build CI/CD quality gates (PR-leve
 
 ---
 
-### 📌 Featured Projects
-*(Replace the repo links below with your actual repository names)*
-
-| Project | Tech Stack | Description |
-| :--- | :--- | :--- |
-| **[Playwright Automation Framework](https://github.com/Karthikkumarjain/your-playwright-repo)** | Playwright, TypeScript, GitHub Actions, Docker | Modular UI & API automation framework with parallel execution and PR-level smoke gates. |
-| **[Rest Assured API Suite](https://github.com/Karthikkumarjain/your-api-repo)** | Java, Rest Assured, TestNG, Maven | Scalable microservices API testing framework with schema validation and reporting. |
-| **[Performance Testing with k6](https://github.com/Karthikkumarjain/your-k6-repo)** | k6, JavaScript, CI/CD | Load, stress, and latency benchmarking scripts for APIs and high-throughput services. |
-| **[AI-Assisted QE Workflows](https://github.com/Karthikkumarjain/your-ai-qe-repo)** | GitHub Copilot, MCP Servers, spec-kit | Templates and experiments for spec-driven testing and intelligent debugging. |
-
----
-
 ### 📊 GitHub Stats
 
 <p align="left">
